@@ -33,3 +33,8 @@ desktop.ini
 *.njsproj
 *.sln
 *.sw?
+
+# Agentes de IA y Habilidades (Exclusión)
+.agents/
+skills-lock.json
+docs/
